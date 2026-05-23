@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Swagata — 1 January 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Poppins:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======== SECTION 1: LOADING ======== -->
+  <section id="loader" aria-label="Loading experience">
+    <div class="loader-inner">
+      <div class="glow-dot"></div>
+      <div class="terminal-lines" id="terminalLines">
+        <p class="t-line" data-delay="400">Connecting to Swagata…</p>
+        <p class="t-line" data-delay="1400">Distance detected…</p>
+        <p class="t-line" data-delay="2400">Emotion level: Infinite</p>
+        <p class="t-line" data-delay="3400">Loading memories…</p>
+      </div>
+      <div class="loader-date" id="loaderDate">
+        <span class="date-text">1 January 2026</span>
+        <span class="date-sub">The day my world changed.</span>
+      </div>
+    </div>
+    <canvas id="rainCanvas" aria-hidden="true"></canvas>
+  </section>
+
+  <!-- ======== MAIN CONTENT ======== -->
+  <main id="mainContent" class="hidden">
+
+    <!-- ======== SECTION 2: HERO ======== -->
+    <section id="hero" class="section-hero" aria-label="Midnight sky hero">
+      <canvas id="starCanvas" aria-hidden="true"></canvas>
+      <div class="cloud cloud-1" aria-hidden="true"></div>
+      <div class="cloud cloud-2" aria-hidden="true"></div>
+      <div class="cloud cloud-3" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-label reveal-fade">For Swagata</p>
+        <h1 class="hero-headline reveal-up">
+          Some people enter<br/>your life quietly…
+        </h1>
+        <h1 class="hero-headline hero-headline-2 reveal-up delay-2">
+          and become your<br/>entire universe.
+        </h1>
+      </div>
+      <div class="scroll-hint reveal-fade delay-4" aria-label="Scroll down">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">scroll</span>
+      </div>
+    </section>
+
+    <!-- ======== SECTION 3: FIRST MEETING ======== -->
+    <section id="firstMeeting" class="section-meeting" aria-label="The first meeting">
+      <div class="meeting-inner">
+        <div class="meeting-chapter reveal-fade">Chapter One</div>
+        <div class="meeting-lines">
+          <p class="m-line reveal-line" data-order="0">I still remember<br/>the first time I saw you.</p>
+          <p class="m-line reveal-line" data-order="1">You were just standing there,<br/>completely unaware.</p>
+          <p class="m-line reveal-line" data-order="2">Unaware that someone<br/>had already fallen.</p>
+          <p class="m-line reveal-line" data-order="3">I didn't know a single moment<br/>could rewrite someone's entire life.</p>
+          <p class="m-line reveal-line" data-order="4">But it did.</p>
+          <p class="m-line reveal-line italic" data-order="5">Mine.</p>
+        </div>
+      </div>
+      <div class="meeting-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- ======== SECTION 4: LATE NIGHT CHAT ======== -->
+    <section id="lateNight" class="section-chat" aria-label="Late night conversations">
+      <div class="chat-bg-blur" aria-hidden="true"></div>
+      <div class="chat-header reveal-fade">
+        <div class="chat-status-dot"></div>
+        <span class="chat-header-name">Swagata</span>
+        <span class="chat-header-time">2:37 AM</span>
+      </div>
+      <div class="chat-window" id="chatWindow">
+        <div class="chat-bubble sent reveal-bubble" data-order="0">
+          <p>Are you awake?</p>
+          <span class="bubble-time">2:37 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="1">
+          <p>Always, when it's you.</p>
+          <span class="bubble-time">2:38 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="2">
+          <p>I keep thinking about<br/>how different my life is<br/>because of you.</p>
+          <span class="bubble-time">2:39 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="3">
+          <p>You make it sound so big.</p>
+          <span class="bubble-time">2:39 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="4">
+          <p>It is big. You are.<br/>Even from so far away,<br/>you fill up all the silence.</p>
+          <span class="bubble-time">2:41 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="5">
+          <p>I miss you.</p>
+          <span class="bubble-time">2:42 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="6">
+          <p>I miss you in a way<br/>that doesn't have words.</p>
+          <span class="bubble-time">2:43 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="7">
+          <p>Don't make me cry.</p>
+          <span class="bubble-time">2:44 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="8">
+          <p>I love that you cry.<br/>It means you feel.<br/>And you feel everything so deeply.</p>
+          <span class="bubble-time">2:44 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="9">
+          <p>You know me too well.</p>
+          <span class="bubble-time">2:45 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="10">
+          <p>I've been studying you<br/>since the first day.<br/>You're the most<br/>beautiful subject.</p>
+          <span class="bubble-time">2:46 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="11">
+          <p>Go to sleep.</p>
+          <span class="bubble-time">2:47 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="12">
+          <p>Good night, Swagata.</p>
+          <span class="bubble-time">2:47 AM</span>
+        </div>
+        <div class="chat-bubble received reveal-bubble" data-order="13">
+          <p>Good night.<br/>Don't miss me too much.</p>
+          <span class="bubble-time">2:48 AM</span>
+        </div>
+        <div class="chat-bubble sent reveal-bubble" data-order="14">
+          <p>No promises.</p>
+          <span class="bubble-time">2:48 AM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SECTION 5: DISTANCE ======== -->
+    <section id="distance" class="section-distance" aria-label="Distance but connected">
+      <canvas id="starsDistanceCanvas" aria-hidden="true"></canvas>
+      <div class="distance-content">
+        <div class="stars-container" aria-hidden="true">
+          <div class="star-a" id="starA">
+            <div class="star-glow"></div>
+            <span class="star-label">You</span>
+          </div>
+          <div class="star-line" id="starLine"></div>
+          <div class="star-b" id="starB">
+            <div class="star-glow"></div>
+            <span class="star-label">Me</span>
+          </div>
+        </div>
+        <div class="distance-text">
+          <p class="d-line reveal-line" data-order="0">Distance never really stopped us.</p>
+          <p class="d-line reveal-line" data-order="1">You always reached my heart<br/>before your messages reached my phone.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SECTION 6: MEMORY GARDEN ======== -->
+    <section id="memoryGarden" class="section-garden" aria-label="Memory garden">
+      <div class="garden-title reveal-fade">
+        <p class="garden-chapter">Memory Garden</p>
+        <p class="garden-hint">touch the flowers</p>
+      </div>
+      <div class="garden-field" id="gardenField" aria-label="Flower garden with memories">
+        <!-- Flowers generated by JS -->
+      </div>
+      <div class="flower-modal hidden" id="flowerModal" role="dialog" aria-modal="true">
+        <div class="flower-modal-inner">
+          <button class="modal-close" id="modalClose" aria-label="Close memory">&times;</button>
+          <div class="modal-memory" id="modalMemory"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SECTION 7: MUSIC ======== -->
+    <section id="musicSection" class="section-music" aria-label="Music player">
+      <div class="vinyl-scene reveal-fade">
+        <div class="vinyl-arm" id="vinylArm" aria-hidden="true"></div>
+        <div class="vinyl-player" id="vinylPlayer" role="button" tabindex="0" aria-label="Play music">
+          <div class="vinyl-disc" id="vinylDisc">
+            <div class="vinyl-center"></div>
+            <div class="vinyl-rings" aria-hidden="true">
+              <div class="vr vr-1"></div>
+              <div class="vr vr-2"></div>
+              <div class="vr vr-3"></div>
+            </div>
+          </div>
+        </div>
+        <div class="vinyl-info">
+          <p class="vinyl-track">Rainy Night in November</p>
+          <p class="vinyl-sub">a song that lives in my chest</p>
+        </div>
+        <p class="vinyl-cta" id="vinylCta">click to play</p>
+      </div>
+    </section>
+
+    <!-- ======== SECTION 8B: BIRTHDAY ======== -->
+    <section id="birthday" class="section-birthday" aria-label="Happy Birthday">
+      <div class="bday-inner">
+        <p class="bday-label reveal-fade">24th May, 2001</p>
+        <h2 class="bday-headline reveal-up">Happy Birthday,<br/>Swagata.</h2>
+        <p class="bday-sub reveal-up delay-2">
+          The universe took its time making you.<br/>
+          Chaotic and soft, loud and gentle,<br/>
+          a little wild and completely irreplaceable.
+        </p>
+        <p class="bday-wish reveal-fade delay-4">
+          I hope this year holds everything<br/>
+          your heart has been quietly asking for.
+        </p>
+        <div class="bday-candles reveal-fade delay-3" aria-hidden="true">
+          <span class="candle"><span class="flame"></span></span>
+          <span class="candle"><span class="flame"></span></span>
+          <span class="candle"><span class="flame"></span></span>
+        </div>
+      </div>
+      <div class="bday-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- ======== SECTION 9: ENDING ======== -->
+    <section id="ending" class="section-ending" aria-label="Ending">
+      <canvas id="sunriseCanvas" aria-hidden="true"></canvas>
+      <div class="ending-content">
+        <p class="e-line reveal-line italic" data-order="0">In every universe…</p>
+        <p class="e-line reveal-line italic" data-order="1">I would still find you.</p>
+        <div class="ending-divider reveal-fade delay-3"></div>
+        <p class="e-signature reveal-fade delay-4">— Subho</p>
+        <p class="e-date reveal-fade delay-5">Since 1st January, 2026</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
